@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:36:13Z",
+  "generated_at": "2026-11-29T00:10:21Z",
   "season": 2026,
   "standings": [
     {
@@ -103,20 +103,6 @@
     {
       "position": 8,
       "team": {
-        "id": 58,
-        "name": "Aston Villa",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "played": 12,
-      "won": 4,
-      "draw": 5,
-      "lost": 3,
-      "gd": -2,
-      "points": 17
-    },
-    {
-      "position": 9,
-      "team": {
         "id": 61,
         "name": "Chelsea",
         "crest": "https://crests.football-data.org/61.png"
@@ -129,7 +115,7 @@
       "points": 16
     },
     {
-      "position": 10,
+      "position": 9,
       "team": {
         "id": 62,
         "name": "Everton",
@@ -143,7 +129,7 @@
       "points": 16
     },
     {
-      "position": 11,
+      "position": 10,
       "team": {
         "id": 73,
         "name": "Tottenham",
@@ -154,6 +140,20 @@
       "draw": 3,
       "lost": 4,
       "gd": 1,
+      "points": 15
+    },
+    {
+      "position": 11,
+      "team": {
+        "id": 58,
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "played": 12,
+      "won": 3,
+      "draw": 6,
+      "lost": 3,
+      "gd": -3,
       "points": 15
     },
     {
@@ -201,6 +201,20 @@
     {
       "position": 15,
       "team": {
+        "id": 349,
+        "name": "Ipswich Town",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "played": 12,
+      "won": 3,
+      "draw": 3,
+      "lost": 6,
+      "gd": -7,
+      "points": 12
+    },
+    {
+      "position": 16,
+      "team": {
         "id": 1076,
         "name": "Coventry City",
         "crest": "https://crests.football-data.org/1076.png"
@@ -213,7 +227,7 @@
       "points": 12
     },
     {
-      "position": 16,
+      "position": 17,
       "team": {
         "id": 63,
         "name": "Fulham",
@@ -224,20 +238,6 @@
       "draw": 5,
       "lost": 4,
       "gd": -2,
-      "points": 11
-    },
-    {
-      "position": 17,
-      "team": {
-        "id": 349,
-        "name": "Ipswich Town",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "played": 12,
-      "won": 3,
-      "draw": 2,
-      "lost": 7,
-      "gd": -8,
       "points": 11
     },
     {
@@ -285,69 +285,166 @@
   ],
   "today": [
     {
-      "id": 560652,
-      "kickoff_utc": "2026-11-28T15:00:00Z",
+      "id": 560656,
+      "kickoff_utc": "2026-11-29T12:00:00Z",
       "status": "scheduled",
       "matchday": 12,
       "half_time": null,
       "venue": {
-        "name": "Elland Road",
-        "city": "Leeds",
-        "lat": 53.7778,
-        "lon": -1.5722
+        "name": "Hill Dickinson Stadium",
+        "city": "Liverpool",
+        "lat": 53.4478,
+        "lon": -3.0083
       },
       "home": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
+        "id": 62,
+        "name": "Everton FC",
+        "logo": "https://crests.football-data.org/62.png"
       },
       "away": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
+        "id": 64,
+        "name": "Liverpool FC",
+        "logo": "https://crests.football-data.org/64.png"
       },
-      "probability": {
-        "home": 65,
-        "draw": 21,
-        "away": 14
-      },
+      "probability": null,
       "score": null
     },
     {
-      "id": 560655,
-      "kickoff_utc": "2026-11-28T15:00:00Z",
+      "id": 560657,
+      "kickoff_utc": "2026-11-29T14:05:00Z",
       "status": "scheduled",
       "matchday": 12,
       "half_time": null,
       "venue": {
-        "name": "Old Trafford",
-        "city": "Manchester",
-        "lat": 53.4631,
-        "lon": -2.2913
+        "name": "Craven Cottage",
+        "city": "London",
+        "lat": 51.4749,
+        "lon": -0.2217
       },
       "home": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "logo": "https://crests.football-data.org/66.png"
+        "id": 63,
+        "name": "Fulham FC",
+        "logo": "https://crests.football-data.org/63.png"
       },
       "away": {
-        "id": 402,
-        "name": "Brentford FC",
-        "logo": "https://crests.football-data.org/402.png"
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "logo": "https://crests.football-data.org/bournemouth.png"
       },
-      "probability": {
-        "home": 42,
-        "draw": 25,
-        "away": 33
-      },
+      "probability": null,
       "score": null
     },
+    {
+      "id": 560659,
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "scheduled",
+      "matchday": 12,
+      "half_time": null,
+      "venue": {
+        "name": "Amex Stadium",
+        "city": "Brighton",
+        "lat": 50.8616,
+        "lon": -0.0837
+      },
+      "home": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "logo": "https://crests.football-data.org/397.png"
+      },
+      "away": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "logo": "https://crests.football-data.org/67.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560660,
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "scheduled",
+      "matchday": 12,
+      "half_time": null,
+      "venue": {
+        "name": "Stadium of Light",
+        "city": "Sunderland",
+        "lat": 54.9145,
+        "lon": -1.3882
+      },
+      "home": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "logo": "https://crests.football-data.org/71.png"
+      },
+      "away": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "logo": "https://crests.football-data.org/73.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560661,
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "scheduled",
+      "matchday": 12,
+      "half_time": null,
+      "venue": {
+        "name": "Selhurst Park",
+        "city": "London",
+        "lat": 51.3983,
+        "lon": -0.0855
+      },
+      "home": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "logo": "https://crests.football-data.org/354.png"
+      },
+      "away": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "logo": "https://crests.football-data.org/322.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560654,
+      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "status": "scheduled",
+      "matchday": 12,
+      "half_time": null,
+      "venue": {
+        "name": "Emirates Stadium",
+        "city": "London",
+        "lat": 51.5549,
+        "lon": -0.1084
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "logo": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png"
+      },
+      "probability": null,
+      "score": null
+    }
+  ],
+  "recent": [
     {
       "id": 560653,
       "kickoff_utc": "2026-11-28T17:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 12,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 2
+      },
       "venue": {
         "name": "Portman Road",
         "city": "Ipswich",
@@ -369,10 +466,81 @@
         "draw": 25,
         "away": 47
       },
-      "score": null
-    }
-  ],
-  "recent": [
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560652,
+      "kickoff_utc": "2026-11-28T15:00:00Z",
+      "status": "finished",
+      "matchday": 12,
+      "half_time": {
+        "home": 2,
+        "away": 0
+      },
+      "venue": {
+        "name": "Elland Road",
+        "city": "Leeds",
+        "lat": 53.7778,
+        "lon": -1.5722
+      },
+      "home": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "logo": "https://crests.football-data.org/1076.png"
+      },
+      "probability": {
+        "home": 65,
+        "draw": 21,
+        "away": 14
+      },
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560655,
+      "kickoff_utc": "2026-11-28T15:00:00Z",
+      "status": "finished",
+      "matchday": 12,
+      "half_time": {
+        "home": 0,
+        "away": 2
+      },
+      "venue": {
+        "name": "Old Trafford",
+        "city": "Manchester",
+        "lat": 53.4631,
+        "lon": -2.2913
+      },
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "logo": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "id": 402,
+        "name": "Brentford FC",
+        "logo": "https://crests.football-data.org/402.png"
+      },
+      "probability": {
+        "home": 42,
+        "draw": 25,
+        "away": 33
+      },
+      "score": {
+        "home": 0,
+        "away": 4
+      }
+    },
     {
       "id": 560658,
       "kickoff_utc": "2026-11-27T20:00:00Z",
