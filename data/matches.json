@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:10:21Z",
+  "generated_at": "2026-11-29T14:37:55Z",
   "season": 2026,
   "standings": [
     {
@@ -23,11 +23,11 @@
         "name": "Brighton Hove",
         "crest": "https://crests.football-data.org/397.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 7,
       "draw": 1,
-      "lost": 3,
-      "gd": 17,
+      "lost": 4,
+      "gd": 16,
       "points": 22
     },
     {
@@ -51,15 +51,29 @@
         "name": "Liverpool",
         "crest": "https://crests.football-data.org/64.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 6,
-      "draw": 3,
+      "draw": 4,
       "lost": 2,
       "gd": 8,
-      "points": 21
+      "points": 22
     },
     {
       "position": 5,
+      "team": {
+        "id": 1044,
+        "name": "Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "played": 12,
+      "won": 6,
+      "draw": 3,
+      "lost": 3,
+      "gd": 5,
+      "points": 21
+    },
+    {
+      "position": 6,
       "team": {
         "id": 402,
         "name": "Brentford",
@@ -73,7 +87,7 @@
       "points": 20
     },
     {
-      "position": 6,
+      "position": 7,
       "team": {
         "id": 341,
         "name": "Leeds United",
@@ -87,21 +101,35 @@
       "points": 20
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
-        "id": 1044,
-        "name": "Bournemouth",
-        "crest": "https://crests.football-data.org/bournemouth.png"
+        "id": 62,
+        "name": "Everton",
+        "crest": "https://crests.football-data.org/62.png"
       },
-      "played": 11,
-      "won": 5,
-      "draw": 3,
+      "played": 12,
+      "won": 4,
+      "draw": 5,
       "lost": 3,
-      "gd": 4,
-      "points": 18
+      "gd": -2,
+      "points": 17
     },
     {
-      "position": 8,
+      "position": 9,
+      "team": {
+        "id": 73,
+        "name": "Tottenham",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "played": 12,
+      "won": 4,
+      "draw": 4,
+      "lost": 4,
+      "gd": 1,
+      "points": 16
+    },
+    {
+      "position": 10,
       "team": {
         "id": 61,
         "name": "Chelsea",
@@ -115,35 +143,35 @@
       "points": 16
     },
     {
-      "position": 9,
+      "position": 11,
       "team": {
-        "id": 62,
-        "name": "Everton",
-        "crest": "https://crests.football-data.org/62.png"
+        "id": 67,
+        "name": "Newcastle",
+        "crest": "https://crests.football-data.org/67.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 4,
       "draw": 4,
-      "lost": 3,
+      "lost": 4,
       "gd": -2,
       "points": 16
     },
     {
-      "position": 10,
+      "position": 12,
       "team": {
-        "id": 73,
-        "name": "Tottenham",
-        "crest": "https://crests.football-data.org/73.png"
+        "id": 322,
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
       },
-      "played": 11,
-      "won": 4,
-      "draw": 3,
-      "lost": 4,
-      "gd": 1,
+      "played": 12,
+      "won": 3,
+      "draw": 6,
+      "lost": 3,
+      "gd": 2,
       "points": 15
     },
     {
-      "position": 11,
+      "position": 13,
       "team": {
         "id": 58,
         "name": "Aston Villa",
@@ -155,34 +183,6 @@
       "lost": 3,
       "gd": -3,
       "points": 15
-    },
-    {
-      "position": 12,
-      "team": {
-        "id": 322,
-        "name": "Hull City",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "played": 11,
-      "won": 3,
-      "draw": 5,
-      "lost": 3,
-      "gd": 2,
-      "points": 14
-    },
-    {
-      "position": 13,
-      "team": {
-        "id": 67,
-        "name": "Newcastle",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "played": 11,
-      "won": 3,
-      "draw": 4,
-      "lost": 4,
-      "gd": -3,
-      "points": 13
     },
     {
       "position": 14,
@@ -233,11 +233,11 @@
         "name": "Fulham",
         "crest": "https://crests.football-data.org/63.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 2,
       "draw": 5,
-      "lost": 4,
-      "gd": -2,
+      "lost": 5,
+      "gd": -3,
       "points": 11
     },
     {
@@ -247,12 +247,12 @@
         "name": "Sunderland",
         "crest": "https://crests.football-data.org/71.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 2,
-      "draw": 3,
+      "draw": 4,
       "lost": 6,
       "gd": -9,
-      "points": 9
+      "points": 10
     },
     {
       "position": 19,
@@ -275,21 +275,24 @@
         "name": "Crystal Palace",
         "crest": "https://crests.football-data.org/354.png"
       },
-      "played": 11,
+      "played": 12,
       "won": 2,
-      "draw": 1,
+      "draw": 2,
       "lost": 8,
       "gd": -15,
-      "points": 7
+      "points": 8
     }
   ],
   "today": [
     {
       "id": 560656,
       "kickoff_utc": "2026-11-29T12:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 12,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 1
+      },
       "venue": {
         "name": "Hill Dickinson Stadium",
         "city": "Liverpool",
@@ -307,12 +310,15 @@
         "logo": "https://crests.football-data.org/64.png"
       },
       "probability": null,
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": 560657,
       "kickoff_utc": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 12,
       "half_time": null,
       "venue": {
@@ -331,13 +337,20 @@
         "name": "AFC Bournemouth",
         "logo": "https://crests.football-data.org/bournemouth.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 30,
+        "draw": 33,
+        "away": 37
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": 560659,
       "kickoff_utc": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 12,
       "half_time": null,
       "venue": {
@@ -356,13 +369,20 @@
         "name": "Newcastle United FC",
         "logo": "https://crests.football-data.org/67.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 36,
+        "draw": 27,
+        "away": 37
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": 560660,
       "kickoff_utc": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 12,
       "half_time": null,
       "venue": {
@@ -381,13 +401,20 @@
         "name": "Tottenham Hotspur FC",
         "logo": "https://crests.football-data.org/73.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 9,
+        "draw": 24,
+        "away": 67
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": 560661,
       "kickoff_utc": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 12,
       "half_time": null,
       "venue": {
@@ -406,8 +433,15 @@
         "name": "Hull City AFC",
         "logo": "https://crests.football-data.org/322.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 46,
+        "draw": 31,
+        "away": 23
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": 560654,
@@ -431,7 +465,11 @@
         "name": "Manchester City FC",
         "logo": "https://crests.football-data.org/65.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 48,
+        "draw": 25,
+        "away": 27
+      },
       "score": null
     }
   ],
