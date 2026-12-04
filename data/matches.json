@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:42:53Z",
+  "generated_at": "2026-12-04T06:25:55Z",
   "season": 2026,
   "standings": [
     {
@@ -103,6 +103,20 @@
     {
       "position": 8,
       "team": {
+        "id": 73,
+        "name": "Tottenham",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "played": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "gd": 3,
+      "points": 19
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 61,
         "name": "Chelsea",
         "crest": "https://crests.football-data.org/61.png"
@@ -115,7 +129,7 @@
       "points": 19
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 67,
         "name": "Newcastle",
@@ -129,7 +143,7 @@
       "points": 19
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 322,
         "name": "Hull City",
@@ -139,20 +153,6 @@
       "won": 4,
       "draw": 6,
       "lost": 3,
-      "gd": 3,
-      "points": 18
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 73,
-        "name": "Tottenham",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "played": 12,
-      "won": 5,
-      "draw": 3,
-      "lost": 4,
       "gd": 3,
       "points": 18
     },
@@ -215,6 +215,20 @@
     {
       "position": 16,
       "team": {
+        "id": 63,
+        "name": "Fulham",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "played": 13,
+      "won": 2,
+      "draw": 6,
+      "lost": 5,
+      "gd": -3,
+      "points": 12
+    },
+    {
+      "position": 17,
+      "team": {
         "id": 349,
         "name": "Ipswich Town",
         "crest": "https://crests.football-data.org/349.png"
@@ -225,20 +239,6 @@
       "lost": 7,
       "gd": -9,
       "points": 12
-    },
-    {
-      "position": 17,
-      "team": {
-        "id": 63,
-        "name": "Fulham",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "played": 12,
-      "won": 2,
-      "draw": 5,
-      "lost": 5,
-      "gd": -3,
-      "points": 11
     },
     {
       "position": 18,
@@ -283,13 +283,17 @@
       "points": 7
     }
   ],
-  "today": [
+  "today": [],
+  "recent": [
     {
       "id": 560662,
       "kickoff_utc": "2026-12-03T20:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 13,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
       "venue": {
         "name": "Tottenham Hotspur Stadium",
         "city": "London",
@@ -311,10 +315,11 @@
         "draw": 25,
         "away": 21
       },
-      "score": null
-    }
-  ],
-  "recent": [
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
     {
       "id": 560666,
       "kickoff_utc": "2026-12-02T20:15:00Z",
