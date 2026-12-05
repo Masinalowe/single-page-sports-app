@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:43:35Z",
+  "generated_at": "2026-12-05T14:46:14Z",
   "season": 2026,
   "standings": [
     {
@@ -37,11 +37,11 @@
         "name": "Liverpool",
         "crest": "https://crests.football-data.org/64.png"
       },
-      "played": 13,
+      "played": 14,
       "won": 7,
       "draw": 4,
-      "lost": 2,
-      "gd": 9,
+      "lost": 3,
+      "gd": 6,
       "points": 25
     },
     {
@@ -75,6 +75,20 @@
     {
       "position": 6,
       "team": {
+        "id": 61,
+        "name": "Chelsea",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "played": 14,
+      "won": 7,
+      "draw": 1,
+      "lost": 6,
+      "gd": 3,
+      "points": 22
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 402,
         "name": "Brentford",
         "crest": "https://crests.football-data.org/402.png"
@@ -87,7 +101,7 @@
       "points": 21
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
         "id": 341,
         "name": "Leeds United",
@@ -101,7 +115,7 @@
       "points": 20
     },
     {
-      "position": 8,
+      "position": 9,
       "team": {
         "id": 73,
         "name": "Tottenham",
@@ -112,20 +126,6 @@
       "draw": 4,
       "lost": 4,
       "gd": 3,
-      "points": 19
-    },
-    {
-      "position": 9,
-      "team": {
-        "id": 61,
-        "name": "Chelsea",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "played": 13,
-      "won": 6,
-      "draw": 1,
-      "lost": 6,
-      "gd": 0,
       "points": 19
     },
     {
@@ -287,9 +287,12 @@
     {
       "id": 560676,
       "kickoff_utc": "2026-12-05T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 14,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Stamford Bridge",
         "city": "London",
@@ -306,8 +309,15 @@
         "name": "Liverpool FC",
         "logo": "https://crests.football-data.org/64.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 86,
+        "draw": 13,
+        "away": 1
+      },
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "id": 560673,
@@ -331,7 +341,11 @@
         "name": "Coventry City FC",
         "logo": "https://crests.football-data.org/1076.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 59,
+        "draw": 22,
+        "away": 19
+      },
       "score": null
     },
     {
@@ -356,7 +370,11 @@
         "name": "Ipswich Town FC",
         "logo": "https://crests.football-data.org/349.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 67,
+        "draw": 20,
+        "away": 13
+      },
       "score": null
     },
     {
@@ -381,7 +399,11 @@
         "name": "Hull City AFC",
         "logo": "https://crests.football-data.org/322.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 70,
+        "draw": 19,
+        "away": 11
+      },
       "score": null
     },
     {
@@ -406,7 +428,11 @@
         "name": "Crystal Palace FC",
         "logo": "https://crests.football-data.org/354.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 60,
+        "draw": 22,
+        "away": 18
+      },
       "score": null
     },
     {
@@ -431,7 +457,11 @@
         "name": "Brighton & Hove Albion FC",
         "logo": "https://crests.football-data.org/397.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 30,
+        "draw": 29,
+        "away": 41
+      },
       "score": null
     },
     {
@@ -456,7 +486,11 @@
         "name": "Manchester City FC",
         "logo": "https://crests.football-data.org/65.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 29,
+        "draw": 25,
+        "away": 46
+      },
       "score": null
     }
   ],
