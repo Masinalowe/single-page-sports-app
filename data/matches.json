@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:00:25Z",
+  "generated_at": "2026-12-12T03:53:00Z",
   "season": 2026,
   "standings": [
     {
@@ -283,6 +283,107 @@
       "points": 8
     }
   ],
-  "today": [],
+  "today": [
+    {
+      "id": 560686,
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "half_time": null,
+      "venue": {
+        "name": "Portman Road",
+        "city": "Ipswich",
+        "lat": 52.055,
+        "lon": 1.145
+      },
+      "home": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "logo": "https://crests.football-data.org/349.png"
+      },
+      "away": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "logo": "https://crests.football-data.org/67.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560690,
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "half_time": null,
+      "venue": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "lat": 53.4308,
+        "lon": -2.9608
+      },
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "logo": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560691,
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "half_time": null,
+      "venue": {
+        "name": "Craven Cottage",
+        "city": "London",
+        "lat": 51.4749,
+        "lon": -0.2217
+      },
+      "home": {
+        "id": 63,
+        "name": "Fulham FC",
+        "logo": "https://crests.football-data.org/63.png"
+      },
+      "away": {
+        "id": 402,
+        "name": "Brentford FC",
+        "logo": "https://crests.football-data.org/402.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560689,
+      "kickoff_utc": "2026-12-12T17:30:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "half_time": null,
+      "venue": {
+        "name": "Etihad Stadium",
+        "city": "Manchester",
+        "lat": 53.4831,
+        "lon": -2.2004
+      },
+      "home": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png"
+      },
+      "away": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "logo": "https://crests.football-data.org/61.png"
+      },
+      "probability": null,
+      "score": null
+    }
+  ],
   "recent": []
 }
