@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:37:55Z",
+  "generated_at": "2026-12-15T08:08:33Z",
   "season": 2026,
   "standings": [
     {
@@ -283,13 +283,17 @@
       "points": 11
     }
   ],
-  "today": [
+  "today": [],
+  "recent": [
     {
       "id": 560684,
       "kickoff_utc": "2026-12-14T20:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 15,
-      "half_time": null,
+      "half_time": {
+        "home": 2,
+        "away": 0
+      },
       "venue": {
         "name": "MKM Stadium",
         "city": "Hull",
@@ -307,8 +311,10 @@
         "logo": "https://crests.football-data.org/73.png"
       },
       "probability": null,
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     }
-  ],
-  "recent": []
+  ]
 }
