@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:39:23Z",
+  "generated_at": "2026-12-19T19:59:48Z",
   "season": 2026,
   "standings": [
     {
@@ -24,14 +24,28 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "played": 16,
-      "won": 8,
-      "draw": 5,
+      "won": 9,
+      "draw": 4,
       "lost": 3,
-      "gd": 10,
-      "points": 29
+      "gd": 11,
+      "points": 31
     },
     {
       "position": 3,
+      "team": {
+        "id": 64,
+        "name": "Liverpool",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "played": 16,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "gd": 7,
+      "points": 29
+    },
+    {
+      "position": 4,
       "team": {
         "id": 397,
         "name": "Brighton Hove",
@@ -45,21 +59,21 @@
       "points": 27
     },
     {
-      "position": 4,
+      "position": 5,
       "team": {
-        "id": 64,
-        "name": "Liverpool",
-        "crest": "https://crests.football-data.org/64.png"
+        "id": 341,
+        "name": "Leeds United",
+        "crest": "https://crests.football-data.org/341.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "gd": 6,
-      "points": 26
+      "gd": 10,
+      "points": 27
     },
     {
-      "position": 5,
+      "position": 6,
       "team": {
         "id": 402,
         "name": "Brentford",
@@ -73,35 +87,7 @@
       "points": 25
     },
     {
-      "position": 6,
-      "team": {
-        "id": 322,
-        "name": "Hull City",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "played": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "gd": 7,
-      "points": 25
-    },
-    {
       "position": 7,
-      "team": {
-        "id": 341,
-        "name": "Leeds United",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "played": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "gd": 7,
-      "points": 25
-    },
-    {
-      "position": 8,
       "team": {
         "id": 67,
         "name": "Newcastle",
@@ -113,6 +99,20 @@
       "lost": 5,
       "gd": 4,
       "points": 25
+    },
+    {
+      "position": 8,
+      "team": {
+        "id": 322,
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "played": 16,
+      "won": 6,
+      "draw": 6,
+      "lost": 4,
+      "gd": 6,
+      "points": 24
     },
     {
       "position": 9,
@@ -163,11 +163,11 @@
         "name": "Tottenham",
         "crest": "https://crests.football-data.org/73.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 5,
       "draw": 5,
-      "lost": 5,
-      "gd": 1,
+      "lost": 6,
+      "gd": 0,
       "points": 20
     },
     {
@@ -221,10 +221,10 @@
       },
       "played": 16,
       "won": 2,
-      "draw": 8,
-      "lost": 6,
-      "gd": -5,
-      "points": 14
+      "draw": 7,
+      "lost": 7,
+      "gd": -8,
+      "points": 13
     },
     {
       "position": 17,
@@ -322,9 +322,12 @@
     {
       "id": 560692,
       "kickoff_utc": "2026-12-19T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 0
+      },
       "venue": {
         "name": "Elland Road",
         "city": "Leeds",
@@ -347,16 +350,19 @@
         "away": 22
       },
       "score": {
-        "home": 0,
+        "home": 3,
         "away": 0
       }
     },
     {
       "id": 560696,
       "kickoff_utc": "2026-12-19T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Etihad Stadium",
         "city": "Manchester",
@@ -379,16 +385,19 @@
         "away": 8
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       }
     },
     {
       "id": 560698,
       "kickoff_utc": "2026-12-19T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Vitality Stadium",
         "city": "Bournemouth",
@@ -411,16 +420,19 @@
         "away": 13
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       }
     },
     {
       "id": 560700,
       "kickoff_utc": "2026-12-19T17:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -442,7 +454,10 @@
         "draw": 24,
         "away": 26
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     }
   ],
   "recent": [
