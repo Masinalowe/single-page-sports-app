@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:00:24Z",
+  "generated_at": "2026-12-19T11:06:34Z",
   "season": 2026,
   "standings": [
     {
@@ -306,7 +306,11 @@
         "name": "Newcastle United FC",
         "logo": "https://crests.football-data.org/67.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 47,
+        "draw": 26,
+        "away": 27
+      },
       "score": null
     },
     {
@@ -331,7 +335,11 @@
         "name": "Fulham FC",
         "logo": "https://crests.football-data.org/63.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 51,
+        "draw": 27,
+        "away": 22
+      },
       "score": null
     },
     {
@@ -356,7 +364,11 @@
         "name": "Hull City AFC",
         "logo": "https://crests.football-data.org/322.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 78,
+        "draw": 14,
+        "away": 8
+      },
       "score": null
     },
     {
@@ -381,7 +393,11 @@
         "name": "Coventry City FC",
         "logo": "https://crests.football-data.org/1076.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 68,
+        "draw": 19,
+        "away": 13
+      },
       "score": null
     },
     {
@@ -406,7 +422,11 @@
         "name": "Tottenham Hotspur FC",
         "logo": "https://crests.football-data.org/73.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 50,
+        "draw": 24,
+        "away": 26
+      },
       "score": null
     }
   ],
