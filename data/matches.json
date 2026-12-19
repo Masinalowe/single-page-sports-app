@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:08:33Z",
+  "generated_at": "2026-12-19T00:00:24Z",
   "season": 2026,
   "standings": [
     {
@@ -283,7 +283,133 @@
       "points": 11
     }
   ],
-  "today": [],
+  "today": [
+    {
+      "id": 560695,
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "half_time": null,
+      "venue": {
+        "name": "Gtech Community Stadium",
+        "city": "London",
+        "lat": 51.4907,
+        "lon": -0.2887
+      },
+      "home": {
+        "id": 402,
+        "name": "Brentford FC",
+        "logo": "https://crests.football-data.org/402.png"
+      },
+      "away": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "logo": "https://crests.football-data.org/67.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560692,
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "half_time": null,
+      "venue": {
+        "name": "Elland Road",
+        "city": "Leeds",
+        "lat": 53.7778,
+        "lon": -1.5722
+      },
+      "home": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "id": 63,
+        "name": "Fulham FC",
+        "logo": "https://crests.football-data.org/63.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560696,
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "half_time": null,
+      "venue": {
+        "name": "Etihad Stadium",
+        "city": "Manchester",
+        "lat": 53.4831,
+        "lon": -2.2004
+      },
+      "home": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png"
+      },
+      "away": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "logo": "https://crests.football-data.org/322.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560698,
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "half_time": null,
+      "venue": {
+        "name": "Vitality Stadium",
+        "city": "Bournemouth",
+        "lat": 50.7348,
+        "lon": -1.8391
+      },
+      "home": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "logo": "https://crests.football-data.org/bournemouth.png"
+      },
+      "away": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "logo": "https://crests.football-data.org/1076.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560700,
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "half_time": null,
+      "venue": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "lat": 53.4308,
+        "lon": -2.9608
+      },
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "logo": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "logo": "https://crests.football-data.org/73.png"
+      },
+      "probability": null,
+      "score": null
+    }
+  ],
   "recent": [
     {
       "id": 560684,
