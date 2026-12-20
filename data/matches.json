@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:54:48Z",
+  "generated_at": "2026-12-20T20:22:17Z",
   "season": 2026,
   "standings": [
     {
@@ -9,12 +9,12 @@
         "name": "Arsenal",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "played": 15,
-      "won": 10,
+      "played": 16,
+      "won": 11,
       "draw": 4,
       "lost": 1,
-      "gd": 13,
-      "points": 34
+      "gd": 14,
+      "points": 37
     },
     {
       "position": 2,
@@ -215,15 +215,15 @@
     {
       "position": 16,
       "team": {
-        "id": 354,
-        "name": "Crystal Palace",
-        "crest": "https://crests.football-data.org/354.png"
+        "id": 71,
+        "name": "Sunderland",
+        "crest": "https://crests.football-data.org/71.png"
       },
       "played": 16,
-      "won": 4,
-      "draw": 2,
-      "lost": 10,
-      "gd": -15,
+      "won": 3,
+      "draw": 5,
+      "lost": 8,
+      "gd": -11,
       "points": 14
     },
     {
@@ -243,16 +243,16 @@
     {
       "position": 18,
       "team": {
-        "id": 71,
-        "name": "Sunderland",
-        "crest": "https://crests.football-data.org/71.png"
+        "id": 354,
+        "name": "Crystal Palace",
+        "crest": "https://crests.football-data.org/354.png"
       },
       "played": 16,
       "won": 3,
-      "draw": 4,
-      "lost": 9,
-      "gd": -12,
-      "points": 13
+      "draw": 3,
+      "lost": 10,
+      "gd": -16,
+      "points": 12
     },
     {
       "position": 19,
@@ -275,11 +275,11 @@
         "name": "Man United",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 2,
       "draw": 5,
-      "lost": 8,
-      "gd": -13,
+      "lost": 9,
+      "gd": -14,
       "points": 11
     }
   ],
@@ -287,7 +287,7 @@
     {
       "id": 560693,
       "kickoff_utc": "2026-12-20T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
       "half_time": {
         "home": 1,
@@ -322,7 +322,7 @@
     {
       "id": 560694,
       "kickoff_utc": "2026-12-20T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
       "half_time": {
         "home": 1,
@@ -357,7 +357,7 @@
     {
       "id": 560697,
       "kickoff_utc": "2026-12-20T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 16,
       "half_time": {
         "home": 0,
@@ -385,16 +385,19 @@
         "away": 32
       },
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       }
     },
     {
       "id": 560699,
       "kickoff_utc": "2026-12-20T16:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 2,
+        "away": 1
+      },
       "venue": {
         "name": "Emirates Stadium",
         "city": "London",
@@ -416,7 +419,10 @@
         "draw": 18,
         "away": 13
       },
-      "score": null
+      "score": {
+        "home": 3,
+        "away": 2
+      }
     }
   ],
   "recent": [
