@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:02:59Z",
+  "generated_at": "2026-12-21T13:38:18Z",
   "season": 2026,
   "standings": [
     {
@@ -306,7 +306,11 @@
         "name": "Aston Villa FC",
         "logo": "https://crests.football-data.org/58.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 46,
+        "draw": 25,
+        "away": 29
+      },
       "score": null
     }
   ],
