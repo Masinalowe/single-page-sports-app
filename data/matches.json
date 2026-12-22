@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:38:18Z",
+  "generated_at": "2026-12-22T02:29:25Z",
   "season": 2026,
   "standings": [
     {
@@ -89,6 +89,20 @@
     {
       "position": 7,
       "team": {
+        "id": 58,
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "gd": 6,
+      "points": 25
+    },
+    {
+      "position": 8,
+      "team": {
         "id": 67,
         "name": "Newcastle",
         "crest": "https://crests.football-data.org/67.png"
@@ -101,7 +115,7 @@
       "points": 25
     },
     {
-      "position": 8,
+      "position": 9,
       "team": {
         "id": 322,
         "name": "Hull City",
@@ -115,21 +129,21 @@
       "points": 24
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 61,
         "name": "Chelsea",
         "crest": "https://crests.football-data.org/61.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 7,
       "draw": 2,
-      "lost": 6,
-      "gd": 3,
+      "lost": 7,
+      "gd": 1,
       "points": 23
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 1044,
         "name": "Bournemouth",
@@ -141,20 +155,6 @@
       "lost": 5,
       "gd": 0,
       "points": 23
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 58,
-        "name": "Aston Villa",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "played": 15,
-      "won": 5,
-      "draw": 7,
-      "lost": 3,
-      "gd": 4,
-      "points": 22
     },
     {
       "position": 12,
@@ -283,13 +283,17 @@
       "points": 11
     }
   ],
-  "today": [
+  "today": [],
+  "recent": [
     {
       "id": 560701,
       "kickoff_utc": "2026-12-21T20:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 16,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 2
+      },
       "venue": {
         "name": "Stamford Bridge",
         "city": "London",
@@ -311,8 +315,10 @@
         "draw": 25,
         "away": 29
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     }
-  ],
-  "recent": []
+  ]
 }
