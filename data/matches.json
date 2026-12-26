@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:44:00Z",
+  "generated_at": "2026-12-26T20:35:08Z",
   "season": 2026,
   "standings": [
     {
@@ -19,6 +19,20 @@
     {
       "position": 2,
       "team": {
+        "id": 65,
+        "name": "Man City",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "played": 17,
+      "won": 10,
+      "draw": 4,
+      "lost": 3,
+      "gd": 12,
+      "points": 34
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 397,
         "name": "Brighton Hove",
         "crest": "https://crests.football-data.org/397.png"
@@ -27,22 +41,8 @@
       "won": 10,
       "draw": 3,
       "lost": 4,
-      "gd": 24,
+      "gd": 25,
       "points": 33
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 65,
-        "name": "Man City",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "played": 16,
-      "won": 9,
-      "draw": 4,
-      "lost": 3,
-      "gd": 11,
-      "points": 31
     },
     {
       "position": 4,
@@ -51,12 +51,12 @@
         "name": "Liverpool",
         "crest": "https://crests.football-data.org/64.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 8,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
       "gd": 7,
-      "points": 29
+      "points": 30
     },
     {
       "position": 5,
@@ -103,30 +103,30 @@
     {
       "position": 8,
       "team": {
-        "id": 67,
-        "name": "Newcastle",
-        "crest": "https://crests.football-data.org/67.png"
+        "id": 322,
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
       },
-      "played": 16,
-      "won": 7,
-      "draw": 4,
-      "lost": 5,
-      "gd": 4,
+      "played": 17,
+      "won": 6,
+      "draw": 7,
+      "lost": 4,
+      "gd": 6,
       "points": 25
     },
     {
       "position": 9,
       "team": {
-        "id": 322,
-        "name": "Hull City",
-        "crest": "https://crests.football-data.org/322.png"
+        "id": 67,
+        "name": "Newcastle",
+        "crest": "https://crests.football-data.org/67.png"
       },
-      "played": 16,
-      "won": 6,
-      "draw": 6,
-      "lost": 4,
-      "gd": 6,
-      "points": 24
+      "played": 17,
+      "won": 7,
+      "draw": 4,
+      "lost": 6,
+      "gd": 3,
+      "points": 25
     },
     {
       "position": 10,
@@ -237,7 +237,7 @@
       "won": 2,
       "draw": 7,
       "lost": 8,
-      "gd": -11,
+      "gd": -12,
       "points": 13
     },
     {
@@ -322,7 +322,7 @@
     {
       "id": 560705,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 17,
       "half_time": {
         "home": 0,
@@ -357,7 +357,7 @@
     {
       "id": 560708,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 17,
       "half_time": {
         "home": 0,
@@ -386,13 +386,13 @@
       },
       "score": {
         "home": 0,
-        "away": 3
+        "away": 4
       }
     },
     {
       "id": 560709,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 17,
       "half_time": {
         "home": 1,
@@ -427,7 +427,7 @@
     {
       "id": 560711,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 17,
       "half_time": {
         "home": 0,
@@ -462,9 +462,12 @@
     {
       "id": 560710,
       "kickoff_utc": "2026-12-26T17:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
       "venue": {
         "name": "MKM Stadium",
         "city": "Hull",
@@ -486,12 +489,15 @@
         "draw": 20,
         "away": 64
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": 560707,
       "kickoff_utc": "2026-12-26T20:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 17,
       "half_time": null,
       "venue": {
@@ -515,7 +521,10 @@
         "draw": 25,
         "away": 47
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     }
   ],
   "recent": [
