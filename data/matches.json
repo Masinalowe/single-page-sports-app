@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:59:28Z",
+  "generated_at": "2026-12-26T16:44:00Z",
   "season": 2026,
   "standings": [
     {
@@ -19,6 +19,20 @@
     {
       "position": 2,
       "team": {
+        "id": 397,
+        "name": "Brighton Hove",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "played": 17,
+      "won": 10,
+      "draw": 3,
+      "lost": 4,
+      "gd": 24,
+      "points": 33
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 65,
         "name": "Man City",
         "crest": "https://crests.football-data.org/65.png"
@@ -29,20 +43,6 @@
       "lost": 3,
       "gd": 11,
       "points": 31
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 397,
-        "name": "Brighton Hove",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "played": 16,
-      "won": 9,
-      "draw": 3,
-      "lost": 4,
-      "gd": 21,
-      "points": 30
     },
     {
       "position": 4,
@@ -61,44 +61,44 @@
     {
       "position": 5,
       "team": {
+        "id": 58,
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "played": 17,
+      "won": 7,
+      "draw": 7,
+      "lost": 3,
+      "gd": 8,
+      "points": 28
+    },
+    {
+      "position": 6,
+      "team": {
         "id": 341,
         "name": "Leeds United",
         "crest": "https://crests.football-data.org/341.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 7,
       "draw": 6,
-      "lost": 3,
-      "gd": 10,
+      "lost": 4,
+      "gd": 8,
       "points": 27
     },
     {
-      "position": 6,
+      "position": 7,
       "team": {
         "id": 402,
         "name": "Brentford",
         "crest": "https://crests.football-data.org/402.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 6,
-      "draw": 7,
+      "draw": 8,
       "lost": 3,
       "gd": 12,
-      "points": 25
-    },
-    {
-      "position": 7,
-      "team": {
-        "id": 58,
-        "name": "Aston Villa",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "played": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "gd": 6,
-      "points": 25
+      "points": 26
     },
     {
       "position": 8,
@@ -145,30 +145,30 @@
     {
       "position": 11,
       "team": {
-        "id": 1044,
-        "name": "Bournemouth",
-        "crest": "https://crests.football-data.org/bournemouth.png"
+        "id": 73,
+        "name": "Tottenham",
+        "crest": "https://crests.football-data.org/73.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 6,
       "draw": 5,
-      "lost": 5,
-      "gd": 0,
+      "lost": 6,
+      "gd": 1,
       "points": 23
     },
     {
       "position": 12,
       "team": {
-        "id": 73,
-        "name": "Tottenham",
-        "crest": "https://crests.football-data.org/73.png"
+        "id": 1044,
+        "name": "Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
       },
-      "played": 16,
-      "won": 5,
+      "played": 17,
+      "won": 6,
       "draw": 5,
       "lost": 6,
-      "gd": 0,
-      "points": 20
+      "gd": -1,
+      "points": 23
     },
     {
       "position": 13,
@@ -191,15 +191,29 @@
         "name": "Everton",
         "crest": "https://crests.football-data.org/62.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 4,
       "draw": 6,
-      "lost": 6,
-      "gd": -5,
+      "lost": 7,
+      "gd": -7,
       "points": 18
     },
     {
       "position": 15,
+      "team": {
+        "id": 71,
+        "name": "Sunderland",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "played": 17,
+      "won": 4,
+      "draw": 5,
+      "lost": 8,
+      "gd": -9,
+      "points": 17
+    },
+    {
+      "position": 16,
       "team": {
         "id": 1076,
         "name": "Coventry City",
@@ -213,35 +227,35 @@
       "points": 16
     },
     {
-      "position": 16,
-      "team": {
-        "id": 71,
-        "name": "Sunderland",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "played": 16,
-      "won": 3,
-      "draw": 5,
-      "lost": 8,
-      "gd": -11,
-      "points": 14
-    },
-    {
       "position": 17,
       "team": {
         "id": 63,
         "name": "Fulham",
         "crest": "https://crests.football-data.org/63.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 2,
       "draw": 7,
-      "lost": 7,
-      "gd": -8,
+      "lost": 8,
+      "gd": -11,
       "points": 13
     },
     {
       "position": 18,
+      "team": {
+        "id": 349,
+        "name": "Ipswich Town",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "played": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "gd": -17,
+      "points": 13
+    },
+    {
+      "position": 19,
       "team": {
         "id": 354,
         "name": "Crystal Palace",
@@ -252,20 +266,6 @@
       "draw": 3,
       "lost": 10,
       "gd": -16,
-      "points": 12
-    },
-    {
-      "position": 19,
-      "team": {
-        "id": 349,
-        "name": "Ipswich Town",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "played": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "gd": -17,
       "points": 12
     },
     {
@@ -287,9 +287,12 @@
     {
       "id": 560702,
       "kickoff_utc": "2026-12-26T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 2,
+        "away": 0
+      },
       "venue": {
         "name": "Villa Park",
         "city": "Birmingham",
@@ -311,14 +314,20 @@
         "draw": 27,
         "away": 29
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": 560705,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
       "venue": {
         "name": "Hill Dickinson Stadium",
         "city": "Liverpool",
@@ -340,14 +349,20 @@
         "draw": 28,
         "away": 22
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "id": 560708,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
       "venue": {
         "name": "Craven Cottage",
         "city": "London",
@@ -369,14 +384,20 @@
         "draw": 25,
         "away": 53
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "id": 560709,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Tottenham Hotspur Stadium",
         "city": "London",
@@ -398,14 +419,20 @@
         "draw": 27,
         "away": 31
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": 560711,
       "kickoff_utc": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 17,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 0
+      },
       "venue": {
         "name": "Portman Road",
         "city": "Ipswich",
@@ -427,7 +454,10 @@
         "draw": 23,
         "away": 56
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": 560710,
