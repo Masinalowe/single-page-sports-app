@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:35:08Z",
+  "generated_at": "2026-12-27T00:15:36Z",
   "season": 2026,
   "standings": [
     {
@@ -285,38 +285,150 @@
   ],
   "today": [
     {
-      "id": 560702,
-      "kickoff_utc": "2026-12-26T12:30:00Z",
+      "id": 560706,
+      "kickoff_utc": "2026-12-27T14:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "half_time": null,
+      "venue": {
+        "name": "Coventry Building Society Arena",
+        "city": "Coventry",
+        "lat": 52.4481,
+        "lon": -1.4954
+      },
+      "home": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "logo": "https://crests.football-data.org/1076.png"
+      },
+      "away": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "logo": "https://crests.football-data.org/61.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560703,
+      "kickoff_utc": "2026-12-27T16:30:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "half_time": null,
+      "venue": {
+        "name": "Old Trafford",
+        "city": "Manchester",
+        "lat": 53.4631,
+        "lon": -2.2913
+      },
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "logo": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "id": 351,
+        "name": "Nottingham Forest FC",
+        "logo": "https://crests.football-data.org/351.png"
+      },
+      "probability": null,
+      "score": null
+    },
+    {
+      "id": 560704,
+      "kickoff_utc": "2026-12-27T19:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "half_time": null,
+      "venue": {
+        "name": "Selhurst Park",
+        "city": "London",
+        "lat": 51.3983,
+        "lon": -0.0855
+      },
+      "home": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "logo": "https://crests.football-data.org/354.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "logo": "https://crests.football-data.org/57.png"
+      },
+      "probability": null,
+      "score": null
+    }
+  ],
+  "recent": [
+    {
+      "id": 560707,
+      "kickoff_utc": "2026-12-26T20:00:00Z",
       "status": "finished",
       "matchday": 17,
       "half_time": {
-        "home": 2,
-        "away": 0
+        "home": 1,
+        "away": 2
       },
       "venue": {
-        "name": "Villa Park",
-        "city": "Birmingham",
-        "lat": 52.5092,
-        "lon": -1.8848
+        "name": "St James' Park",
+        "city": "Newcastle upon Tyne",
+        "lat": 54.9756,
+        "lon": -1.6217
       },
       "home": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "logo": "https://crests.football-data.org/58.png"
+        "id": 67,
+        "name": "Newcastle United FC",
+        "logo": "https://crests.football-data.org/67.png"
       },
       "away": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png"
       },
       "probability": {
-        "home": 44,
-        "draw": 27,
-        "away": 29
+        "home": 28,
+        "draw": 25,
+        "away": 47
       },
       "score": {
-        "home": 2,
-        "away": 0
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "id": 560710,
+      "kickoff_utc": "2026-12-26T17:30:00Z",
+      "status": "finished",
+      "matchday": 17,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
+      "venue": {
+        "name": "MKM Stadium",
+        "city": "Hull",
+        "lat": 53.746,
+        "lon": -0.3676
+      },
+      "home": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "logo": "https://crests.football-data.org/322.png"
+      },
+      "away": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "logo": "https://crests.football-data.org/64.png"
+      },
+      "probability": {
+        "home": 16,
+        "draw": 20,
+        "away": 64
+      },
+      "score": {
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -460,74 +572,40 @@
       }
     },
     {
-      "id": 560710,
-      "kickoff_utc": "2026-12-26T17:30:00Z",
+      "id": 560702,
+      "kickoff_utc": "2026-12-26T12:30:00Z",
       "status": "finished",
       "matchday": 17,
       "half_time": {
-        "home": 0,
-        "away": 1
+        "home": 2,
+        "away": 0
       },
       "venue": {
-        "name": "MKM Stadium",
-        "city": "Hull",
-        "lat": 53.746,
-        "lon": -0.3676
+        "name": "Villa Park",
+        "city": "Birmingham",
+        "lat": 52.5092,
+        "lon": -1.8848
       },
       "home": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "logo": "https://crests.football-data.org/322.png"
+        "id": 58,
+        "name": "Aston Villa FC",
+        "logo": "https://crests.football-data.org/58.png"
       },
       "away": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "logo": "https://crests.football-data.org/64.png"
+        "id": 341,
+        "name": "Leeds United FC",
+        "logo": "https://crests.football-data.org/341.png"
       },
       "probability": {
-        "home": 16,
-        "draw": 20,
-        "away": 64
+        "home": 44,
+        "draw": 27,
+        "away": 29
       },
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 2,
+        "away": 0
       }
     },
-    {
-      "id": 560707,
-      "kickoff_utc": "2026-12-26T20:00:00Z",
-      "status": "live",
-      "matchday": 17,
-      "half_time": null,
-      "venue": {
-        "name": "St James' Park",
-        "city": "Newcastle upon Tyne",
-        "lat": 54.9756,
-        "lon": -1.6217
-      },
-      "home": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "logo": "https://crests.football-data.org/67.png"
-      },
-      "away": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "logo": "https://crests.football-data.org/65.png"
-      },
-      "probability": {
-        "home": 28,
-        "draw": 25,
-        "away": 47
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      }
-    }
-  ],
-  "recent": [
     {
       "id": 560701,
       "kickoff_utc": "2026-12-21T20:00:00Z",
