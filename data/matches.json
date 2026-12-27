@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:15:36Z",
+  "generated_at": "2026-12-27T12:11:58Z",
   "season": 2026,
   "standings": [
     {
@@ -306,7 +306,11 @@
         "name": "Chelsea FC",
         "logo": "https://crests.football-data.org/61.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 19,
+        "draw": 23,
+        "away": 58
+      },
       "score": null
     },
     {
@@ -331,7 +335,11 @@
         "name": "Nottingham Forest FC",
         "logo": "https://crests.football-data.org/351.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 46,
+        "draw": 26,
+        "away": 28
+      },
       "score": null
     },
     {
@@ -356,7 +364,11 @@
         "name": "Arsenal FC",
         "logo": "https://crests.football-data.org/57.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 12,
+        "draw": 19,
+        "away": 69
+      },
       "score": null
     }
   ],
