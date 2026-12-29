@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:30:53Z",
+  "generated_at": "2026-12-29T14:02:54Z",
   "season": 2026,
   "standings": [
     {
@@ -306,7 +306,11 @@
         "name": "Leeds United FC",
         "logo": "https://crests.football-data.org/341.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 21,
+        "draw": 27,
+        "away": 52
+      },
       "score": null
     },
     {
@@ -331,7 +335,11 @@
         "name": "Brighton & Hove Albion FC",
         "logo": "https://crests.football-data.org/397.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 30,
+        "draw": 28,
+        "away": 42
+      },
       "score": null
     },
     {
@@ -356,7 +364,11 @@
         "name": "Manchester City FC",
         "logo": "https://crests.football-data.org/65.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 19,
+        "draw": 23,
+        "away": 58
+      },
       "score": null
     }
   ],
