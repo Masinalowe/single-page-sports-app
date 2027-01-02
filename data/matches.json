@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:23:36Z",
+  "generated_at": "2027-01-02T12:41:44Z",
   "season": 2026,
   "standings": [
     {
@@ -19,6 +19,20 @@
     {
       "position": 2,
       "team": {
+        "id": 397,
+        "name": "Brighton Hove",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "played": 19,
+      "won": 11,
+      "draw": 4,
+      "lost": 4,
+      "gd": 26,
+      "points": 37
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 65,
         "name": "Man City",
         "crest": "https://crests.football-data.org/65.png"
@@ -29,20 +43,6 @@
       "lost": 3,
       "gd": 12,
       "points": 35
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 397,
-        "name": "Brighton Hove",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "played": 18,
-      "won": 10,
-      "draw": 4,
-      "lost": 4,
-      "gd": 25,
-      "points": 34
     },
     {
       "position": 4,
@@ -205,11 +205,11 @@
         "name": "Man United",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 4,
       "draw": 5,
-      "lost": 9,
-      "gd": -10,
+      "lost": 10,
+      "gd": -11,
       "points": 17
     },
     {
@@ -287,7 +287,7 @@
     {
       "id": 560730,
       "kickoff_utc": "2027-01-02T12:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "matchday": 19,
       "half_time": null,
       "venue": {
@@ -306,8 +306,15 @@
         "name": "Manchester United FC",
         "logo": "https://crests.football-data.org/66.png"
       },
-      "probability": null,
-      "score": null
+      "probability": {
+        "home": 68,
+        "draw": 18,
+        "away": 14
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": 560723,
@@ -331,7 +338,11 @@
         "name": "Crystal Palace FC",
         "logo": "https://crests.football-data.org/354.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 61,
+        "draw": 22,
+        "away": 17
+      },
       "score": null
     },
     {
@@ -356,7 +367,11 @@
         "name": "Ipswich Town FC",
         "logo": "https://crests.football-data.org/349.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 83,
+        "draw": 12,
+        "away": 5
+      },
       "score": null
     },
     {
@@ -381,7 +396,11 @@
         "name": "Hull City AFC",
         "logo": "https://crests.football-data.org/322.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 47,
+        "draw": 30,
+        "away": 23
+      },
       "score": null
     },
     {
@@ -406,7 +425,11 @@
         "name": "Coventry City FC",
         "logo": "https://crests.football-data.org/1076.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 76,
+        "draw": 14,
+        "away": 10
+      },
       "score": null
     },
     {
@@ -431,7 +454,11 @@
         "name": "Fulham FC",
         "logo": "https://crests.football-data.org/63.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 51,
+        "draw": 27,
+        "away": 22
+      },
       "score": null
     },
     {
@@ -456,11 +483,46 @@
         "name": "Aston Villa FC",
         "logo": "https://crests.football-data.org/58.png"
       },
-      "probability": null,
+      "probability": {
+        "home": 44,
+        "draw": 26,
+        "away": 30
+      },
       "score": null
     }
   ],
   "recent": [
+    {
+      "id": 560724,
+      "kickoff_utc": "2027-01-01T20:00:00Z",
+      "status": "finished",
+      "matchday": 19,
+      "half_time": {
+        "home": 3,
+        "away": 0
+      },
+      "venue": {
+        "name": "Elland Road",
+        "city": "Leeds",
+        "lat": 53.7778,
+        "lon": -1.5722
+      },
+      "home": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "id": 62,
+        "name": "Everton FC",
+        "logo": "https://crests.football-data.org/62.png"
+      },
+      "probability": null,
+      "score": {
+        "home": 3,
+        "away": 1
+      }
+    },
     {
       "id": 560714,
       "kickoff_utc": "2026-12-30T20:15:00Z",
