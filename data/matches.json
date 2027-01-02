@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:41:44Z",
+  "generated_at": "2027-01-02T17:13:30Z",
   "season": 2026,
   "standings": [
     {
@@ -9,12 +9,12 @@
         "name": "Arsenal",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "played": 18,
-      "won": 12,
+      "played": 19,
+      "won": 13,
       "draw": 5,
       "lost": 1,
-      "gd": 15,
-      "points": 41
+      "gd": 17,
+      "points": 44
     },
     {
       "position": 2,
@@ -27,11 +27,25 @@
       "won": 11,
       "draw": 4,
       "lost": 4,
-      "gd": 26,
+      "gd": 27,
       "points": 37
     },
     {
       "position": 3,
+      "team": {
+        "id": 64,
+        "name": "Liverpool",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "played": 19,
+      "won": 10,
+      "draw": 6,
+      "lost": 3,
+      "gd": 11,
+      "points": 36
+    },
+    {
+      "position": 4,
       "team": {
         "id": 65,
         "name": "Man City",
@@ -45,7 +59,7 @@
       "points": 35
     },
     {
-      "position": 4,
+      "position": 5,
       "team": {
         "id": 341,
         "name": "Leeds United",
@@ -59,32 +73,18 @@
       "points": 33
     },
     {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "name": "Liverpool",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "played": 18,
-      "won": 9,
-      "draw": 6,
-      "lost": 3,
-      "gd": 10,
-      "points": 33
-    },
-    {
       "position": 6,
       "team": {
         "id": 402,
         "name": "Brentford",
         "crest": "https://crests.football-data.org/402.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 7,
-      "draw": 8,
+      "draw": 9,
       "lost": 3,
       "gd": 14,
-      "points": 29
+      "points": 30
     },
     {
       "position": 7,
@@ -117,6 +117,20 @@
     {
       "position": 9,
       "team": {
+        "id": 322,
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "played": 19,
+      "won": 7,
+      "draw": 7,
+      "lost": 5,
+      "gd": 2,
+      "points": 28
+    },
+    {
+      "position": 10,
+      "team": {
         "id": 67,
         "name": "Newcastle",
         "crest": "https://crests.football-data.org/67.png"
@@ -129,7 +143,7 @@
       "points": 26
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 1044,
         "name": "Bournemouth",
@@ -141,20 +155,6 @@
       "lost": 6,
       "gd": 1,
       "points": 26
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 322,
-        "name": "Hull City",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "played": 18,
-      "won": 6,
-      "draw": 7,
-      "lost": 5,
-      "gd": 1,
-      "points": 25
     },
     {
       "position": 12,
@@ -177,12 +177,12 @@
         "name": "Nottingham",
         "crest": "https://crests.football-data.org/351.png"
       },
-      "played": 18,
-      "won": 4,
+      "played": 19,
+      "won": 5,
       "draw": 7,
       "lost": 7,
-      "gd": -6,
-      "points": 19
+      "gd": -5,
+      "points": 22
     },
     {
       "position": 14,
@@ -209,7 +209,7 @@
       "won": 4,
       "draw": 5,
       "lost": 10,
-      "gd": -11,
+      "gd": -12,
       "points": 17
     },
     {
@@ -219,11 +219,11 @@
         "name": "Sunderland",
         "crest": "https://crests.football-data.org/71.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 4,
       "draw": 5,
-      "lost": 9,
-      "gd": -11,
+      "lost": 10,
+      "gd": -12,
       "points": 17
     },
     {
@@ -233,39 +233,39 @@
         "name": "Coventry City",
         "crest": "https://crests.football-data.org/1076.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 5,
       "draw": 1,
-      "lost": 12,
-      "gd": -21,
+      "lost": 13,
+      "gd": -22,
       "points": 16
     },
     {
       "position": 18,
       "team": {
-        "id": 63,
-        "name": "Fulham",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "played": 18,
-      "won": 2,
-      "draw": 7,
-      "lost": 9,
-      "gd": -13,
-      "points": 13
-    },
-    {
-      "position": 19,
-      "team": {
         "id": 354,
         "name": "Crystal Palace",
         "crest": "https://crests.football-data.org/354.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 3,
-      "draw": 4,
+      "draw": 5,
       "lost": 11,
       "gd": -18,
+      "points": 14
+    },
+    {
+      "position": 19,
+      "team": {
+        "id": 63,
+        "name": "Fulham",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "played": 19,
+      "won": 2,
+      "draw": 7,
+      "lost": 10,
+      "gd": -14,
       "points": 13
     },
     {
@@ -275,11 +275,11 @@
         "name": "Ipswich Town",
         "crest": "https://crests.football-data.org/349.png"
       },
-      "played": 18,
+      "played": 19,
       "won": 3,
       "draw": 4,
-      "lost": 11,
-      "gd": -21,
+      "lost": 12,
+      "gd": -23,
       "points": 13
     }
   ],
@@ -287,9 +287,12 @@
     {
       "id": 560730,
       "kickoff_utc": "2027-01-02T12:30:00Z",
-      "status": "live",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 0
+      },
       "venue": {
         "name": "Amex Stadium",
         "city": "Brighton",
@@ -312,16 +315,19 @@
         "away": 14
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 4,
+        "away": 2
       }
     },
     {
       "id": 560723,
       "kickoff_utc": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 1,
+        "away": 2
+      },
       "venue": {
         "name": "Gtech Community Stadium",
         "city": "London",
@@ -343,14 +349,20 @@
         "draw": 22,
         "away": 17
       },
-      "score": null
+      "score": {
+        "home": 4,
+        "away": 4
+      }
     },
     {
       "id": 560725,
       "kickoff_utc": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 0
+      },
       "venue": {
         "name": "Emirates Stadium",
         "city": "London",
@@ -372,14 +384,20 @@
         "draw": 12,
         "away": 5
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": 560726,
       "kickoff_utc": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 0
+      },
       "venue": {
         "name": "Stadium of Light",
         "city": "Sunderland",
@@ -401,14 +419,20 @@
         "draw": 30,
         "away": 23
       },
-      "score": null
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": 560727,
       "kickoff_utc": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 1
+      },
       "venue": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -430,14 +454,20 @@
         "draw": 14,
         "away": 10
       },
-      "score": null
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": 560729,
       "kickoff_utc": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "matchday": 19,
-      "half_time": null,
+      "half_time": {
+        "home": 0,
+        "away": 0
+      },
       "venue": {
         "name": "The City Ground",
         "city": "Nottingham",
@@ -459,7 +489,10 @@
         "draw": 27,
         "away": 22
       },
-      "score": null
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": 560722,
